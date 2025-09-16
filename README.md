@@ -36,17 +36,15 @@ Conversational_Agent/
 ## 🚀 Getting Started  
 
 ### 1. Clone the repo  
-
 git clone https://github.com/CharanKairoju/Conversational_Agent.git
 cd Conversational_Agent
-2. Install dependencies
-bash
-Copy code
+
+### 2. Install dependencies
 pip install -r requirements.txt
-3. Run the conversational loop
-bash
-Copy code
+
+### 3. Run the conversational loop
 python -m app.speech.loop
+
 ⚙️ Requirements
 Python 3.10+
 
@@ -60,12 +58,6 @@ stt.py	Listens to microphone and transcribes speech (Whisper)
 ollama_agent.py	Sends text to Ollama LLM and gets intelligent responses
 tts.py	Converts responses to speech with Kokoro
 loop.py	Orchestrates STT → AI → TTS in a continuous loop
-
-📸 Demo (Coming Soon)
-🎥 Add a short screen recording or gif of the agent talking.
-
-🔮 Roadmap
- Add memory (conversation history)
 
  Web interface (Streamlit / FastAPI)
 
