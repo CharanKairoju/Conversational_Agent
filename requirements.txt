@@ -1,0 +1,15 @@
+# Speech-to-text and text-to-speech components
+vosk
+pyaudio
+sounddevice
+pydub
+numpy
+
+# LangChain and related components
+langgraph
+langchain
+langchain-ollama
+ollama
+
+# Other utilities
+python-dotenv
